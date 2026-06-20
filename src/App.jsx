@@ -10,6 +10,7 @@ import UrlScanner from './pages/UrlScanner';
 import QuizPage from './pages/QuizPage';
 import AnalyticsPage from './pages/AnalyticsPage';
 import ChatAssistant from './pages/ChatAssistant';
+import PasswordChecker from './pages/PasswordChecker';
 
 export default function App() {
   return (
@@ -25,6 +26,7 @@ export default function App() {
           <Route path="risk-assessment" element={<RiskAssessment />} />
           <Route path="phishing-game" element={<PhishingGame />} />
           <Route path="url-scanner" element={<UrlScanner />} />
+          <Route path="password-checker" element={<PasswordChecker />} />
           <Route path="quiz" element={<QuizPage />} />
           <Route path="analytics" element={<AnalyticsPage />} />
           <Route path="chat" element={<ChatAssistant />} />

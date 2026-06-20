@@ -10,7 +10,8 @@ import {
   BarChart3, 
   MessageSquare, 
   LogOut,
-  X
+  X,
+  KeyRound
 } from 'lucide-react';
 
 const navItems = [
@@ -18,6 +19,7 @@ const navItems = [
   { path: '/dashboard/risk-assessment', name: 'Risk Assessment', icon: ShieldAlert },
   { path: '/dashboard/phishing-game', name: 'Phishing Game', icon: MailWarning },
   { path: '/dashboard/url-scanner', name: 'URL Scanner', icon: Globe },
+  { path: '/dashboard/password-checker', name: 'Password Strength', icon: KeyRound },
   { path: '/dashboard/quiz', name: 'Security Quiz', icon: HelpCircle },
   { path: '/dashboard/analytics', name: 'Learning Analytics', icon: BarChart3 },
   { path: '/dashboard/chat', name: 'AI Assistant', icon: MessageSquare },
